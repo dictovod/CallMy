@@ -2,16 +2,16 @@
 
 CallMy — клиент VPN для Android, Windows и Linux. Готовые сборки и контрольные суммы лежат в [релизах](https://github.com/dictovod/CallMy/releases). Исходники в этот репозиторий не выкладываются.
 
-Текущий выпуск: **[1.1.44](https://github.com/dictovod/CallMy/releases/tag/v1.1.44)**.
+Текущий выпуск: **[1.1.46](https://github.com/dictovod/CallMy/releases/tag/v1.1.46)**.
 
 ## Что скачать
 
 | Платформа | Файл | Кому подходит |
 | --- | --- | --- |
-| Android, телефоны ARM64 | `CallMy-compact-v1.1.44-arm64-v8a.apk` | Большинство телефонов |
-| Android, 32-bit ARM | `CallMy-compact-v1.1.44-armeabi-v7a.apk` | Старые телефоны ARMv7 |
-| Android, x86_64 | `CallMy-compact-v1.1.44-x86_64.apk` | Эмулятор и планшеты x86_64 |
-| Android, универсальный | `CallMy-compact-v1.1.44-universal.apk` | Если архитектура неизвестна |
+| Android, телефоны ARM64 | `CallMy-compact-v1.1.46-arm64-v8a.apk` | Большинство телефонов |
+| Android, 32-bit ARM | `CallMy-compact-v1.1.46-armeabi-v7a.apk` | Старые телефоны ARMv7 |
+| Android, x86_64 | `CallMy-compact-v1.1.46-x86_64.apk` | Эмулятор и планшеты x86_64 |
+| Android, универсальный | `CallMy-compact-v1.1.46-universal.apk` | Если архитектура неизвестна |
 | Windows x64 | `CallMy.exe` или `CallMy-compact-windows-amd64.zip` | Windows 64-bit |
 | Linux x86_64 | `CallMy-compact-linux-amd64.tar.gz` | Debian, Ubuntu и другие системы с GTK 3 и WebKitGTK 4.1 |
 
@@ -67,7 +67,7 @@ sh install.sh
 Понадобятся CallMy 1.1.44, Termux с командой `am` и обычный профиль Android. Root не требуется. Интеграция экспериментальная. На отдельных устройствах Android может ограничивать запуск приложений из фона.
 
 1. Вручную подключите VPN и выдайте системные разрешения. В настройках CallMy включите **«Управление через Termux»**.
-2. Скачайте [callmy-termux.sh](https://github.com/dictovod/CallMy/releases/download/v1.1.44/callmy-termux.sh) в домашнюю папку Termux. Сверьте SHA-256 с `SHA256SUMS.txt` и установите команду.
+2. Скачайте [callmy-termux.sh](https://github.com/dictovod/CallMy/releases/download/v1.1.46/callmy-termux.sh) в домашнюю папку Termux. Сверьте SHA-256 с `SHA256SUMS.txt` и установите команду.
 
 ```sh
 cd "$HOME"
@@ -108,7 +108,7 @@ callmy reconnect
 
 ## Домены через VPN и напрямую
 
-В CallMy 1.1.44 для Windows и Linux откройте **«Обход»**. Здесь «чёрный список» означает исключения из VPN. Сайты из него остаются доступными напрямую. Блокировки сайтов в этом разделе нет.
+В CallMy 1.1.46 для Windows и Linux откройте **«Обход»**. Поле ввода содержит `*.`, чтобы можно было сразу ввести домен с поддоменами. Для точного адреса удалите префикс. Здесь «чёрный список» означает исключения из VPN. Сайты из него остаются доступными напрямую. Блокировки сайтов в этом разделе нет.
 
 | Что нужно | Что сделать |
 | --- | --- |
