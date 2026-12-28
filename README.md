@@ -2,7 +2,12 @@
 
 CallMy — клиент VPN для Android, Windows и Linux. Готовые сборки и контрольные суммы лежат в [релизах](https://github.com/dictovod/CallMy/releases). Исходники в этот репозиторий не выкладываются.
 
-Текущий выпуск: **[1.1.52](https://github.com/dictovod/CallMy/releases/tag/v1.1.52)**.
+| Платформа | Актуальная версия |
+| --- | --- |
+| Android | [1.1.53](https://github.com/dictovod/CallMy/releases/tag/v1.1.53) |
+| Windows, Linux и Termux | [1.1.52](https://github.com/dictovod/CallMy/releases/tag/v1.1.52) |
+
+В Android 1.1.53 для просмотра каталога и скачивания APK на вкладке «Приложения» включите VPN CallMy.
 
 В Android кнопка «Синхронизация» в чёрном списке приложений сначала запрашивает список с сервера. Если служебный канал готов, запрос идёт через него. Без связи приложение использует сохранённый список или встроенную копию и показывает источник. При доступности канала приложение повторяет отложенный запрос, если вы не меняли выбор вручную.
 
@@ -14,10 +19,10 @@ CallMy — клиент VPN для Android, Windows и Linux. Готовые с�
 
 | Платформа | Файл | Кому подходит |
 | --- | --- | --- |
-| Android, телефоны ARM64 | `CallMy-compact-v1.1.52-arm64-v8a.apk` | Большинство телефонов |
-| Android, 32-bit ARM | `CallMy-compact-v1.1.52-armeabi-v7a.apk` | Старые телефоны ARMv7 |
-| Android, x86_64 | `CallMy-compact-v1.1.52-x86_64.apk` | Эмулятор и планшеты x86_64 |
-| Android, универсальный | `CallMy-compact-v1.1.52-universal.apk` | Если архитектура неизвестна |
+| Android, телефоны ARM64 | `CallMy-compact-v1.1.53-arm64-v8a.apk` | Большинство телефонов |
+| Android, 32-bit ARM | `CallMy-compact-v1.1.53-armeabi-v7a.apk` | Старые телефоны ARMv7 |
+| Android, x86_64 | `CallMy-compact-v1.1.53-x86_64.apk` | Эмулятор и планшеты x86_64 |
+| Android, универсальный | `CallMy-compact-v1.1.53-universal.apk` | Если архитектура неизвестна |
 | Windows x64 | `CallMy.exe` или `CallMy-compact-windows-amd64.zip` | Windows 64-bit |
 | Linux x86_64 | `CallMy-compact-linux-amd64.tar.gz` | Debian, Ubuntu и другие системы с GTK 3 и WebKitGTK 4.1 |
 
