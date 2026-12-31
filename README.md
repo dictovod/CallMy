@@ -5,8 +5,10 @@ CallMy — клиент VPN для Android, Windows и Linux. Готовые с�
 | Платформа | Актуальная версия |
 | --- | --- |
 | Android | [1.1.53](https://github.com/dictovod/CallMy/releases/tag/v1.1.53) |
-| Linux x86_64 | [1.1.55](https://github.com/dictovod/CallMy/releases/tag/v1.1.55) |
+| Linux x86_64 | [1.1.56](https://github.com/dictovod/CallMy/releases/tag/v1.1.56) |
 | Windows и Termux | [1.1.52](https://github.com/dictovod/CallMy/releases/tag/v1.1.52) |
+
+В Linux 1.1.56 раздел «Обход» принимает IPv4 с TCP-портом. Например, добавьте `192.0.2.10:80 192.0.2.10:443` и переподключите VPN.
 
 В Android 1.1.53 для просмотра каталога и скачивания APK на вкладке «Приложения» включите VPN CallMy.
 
@@ -47,7 +49,7 @@ CallMy — клиент VPN для Android, Windows и Linux. Готовые с�
 
 ## Linux
 
-Для первого перехода на [1.1.55](https://github.com/dictovod/CallMy/releases/download/v1.1.55/CallMy-compact-linux-amd64.tar.gz) закройте CallMy, распакуйте архив и выполните `./install.sh`. В 1.1.55 и следующих версиях кнопка «Скачать и установить» проверяет SHA-256 и обновляет программу и CLI. После установки выйдите из CallMy и запустите его снова. Предыдущие файлы сохраняются с суффиксом `.previous`.
+Для первого перехода на [1.1.56](https://github.com/dictovod/CallMy/releases/download/v1.1.56/CallMy-compact-linux-amd64.tar.gz) закройте CallMy, распакуйте архив и выполните `./install.sh`. В 1.1.55 и следующих версиях кнопка «Скачать и установить» проверяет SHA-256 и обновляет программу и CLI. После установки выйдите из CallMy и запустите его снова. Предыдущие файлы сохраняются с суффиксом `.previous`.
 
 Распакуйте архив и из этой папки выполните:
 
