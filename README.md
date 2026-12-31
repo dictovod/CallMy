@@ -1,14 +1,15 @@
 # CallMy
 
-CallMy — клиент VPN для Android, Windows и Linux. Готовые сборки и контрольные суммы лежат в [релизах](https://github.com/dictovod/CallMy/releases). Исходники в этот репозиторий не выкладываются.
+CallMy — клиент VPN для Android, Windows, Linux и macOS. Готовые сборки и контрольные суммы лежат в [релизах](https://github.com/dictovod/CallMy/releases). Исходники в этот репозиторий не выкладываются.
 
 | Платформа | Актуальная версия |
 | --- | --- |
 | Android | [1.1.53](https://github.com/dictovod/CallMy/releases/tag/v1.1.53) |
-| Linux x86_64 | [1.1.56](https://github.com/dictovod/CallMy/releases/tag/v1.1.56) |
+| macOS Apple Silicon | [1.1.57](https://github.com/dictovod/CallMy/releases/tag/v1.1.57) |
+| Linux x86_64 | [1.1.57](https://github.com/dictovod/CallMy/releases/tag/v1.1.57) |
 | Windows и Termux | [1.1.52](https://github.com/dictovod/CallMy/releases/tag/v1.1.52) |
 
-В Linux 1.1.56 раздел «Обход» принимает IPv4 с TCP-портом. Например, добавьте `192.0.2.10:80 192.0.2.10:443` и переподключите VPN.
+В Linux и macOS 1.1.57 раздел «Обход» принимает IPv4 с TCP-портом. Например, добавьте `192.0.2.10:80 192.0.2.10:443` и переподключите VPN.
 
 В Android 1.1.53 для просмотра каталога и скачивания APK на вкладке «Приложения» включите VPN CallMy.
 
@@ -27,6 +28,7 @@ CallMy — клиент VPN для Android, Windows и Linux. Готовые с�
 | Android, x86_64 | `CallMy-compact-v1.1.53-x86_64.apk` | Эмулятор и планшеты x86_64 |
 | Android, универсальный | `CallMy-compact-v1.1.53-universal.apk` | Если архитектура неизвестна |
 | Windows x64 | `CallMy.exe` или `CallMy-compact-windows-amd64.zip` | Windows 64-bit |
+| macOS Apple Silicon | `CallMy-macOS-arm64.zip` | Mac с чипом Apple M, macOS 13 и новее |
 | Linux x86_64 | `CallMy-compact-linux-amd64.tar.gz` | Debian, Ubuntu и другие системы с GTK 3 и WebKitGTK 4.1 |
 
 Проверьте файл по `SHA256SUMS.txt` из того же релиза.
@@ -41,15 +43,21 @@ CallMy — клиент VPN для Android, Windows и Linux. Готовые с�
 
 Начиная с 1.1.31, сборка GitHub умеет проверять новые релизы. Если проверка включена и в релизе есть подходящий APK, CallMy предложит его скачать. Установку всё равно нужно подтвердить.
 
-Перенос входа ВК между Android, Windows и Linux есть в разделе авторизации: экспорт создаёт файл `.callmy-vk`, импорт принимает его на другом устройстве. Файл открывает доступ к аккаунту, храните его как пароль.
+Перенос входа ВК между Android, Windows, Linux и macOS есть в разделе авторизации: экспорт создаёт файл `.callmy-vk`, импорт принимает его на другом устройстве. Файл открывает доступ к аккаунту, храните его как пароль.
 
 ## Windows
 
 Скачайте `CallMy.exe` или распакуйте ZIP и запустите EXE. При старте Windows запросит права администратора через UAC.
 
+## macOS
+
+Распакуйте ZIP и откройте CallMy.app. Приложение подписано локально без нотариального заверения Apple. Для настройки VPN нужны права администратора.
+
+Маршрутизация по TCP-портам на Mac экспериментальная. Приложение использует отдельный набор правил PF. Формат правил проверен в macOS, прохождение трафика через VPN на Mac для этих портов пока не подтверждено. Другие порты и UDP следуют существующим маршрутам, включая доменные правила.
+
 ## Linux
 
-Для первого перехода на [1.1.56](https://github.com/dictovod/CallMy/releases/download/v1.1.56/CallMy-compact-linux-amd64.tar.gz) закройте CallMy, распакуйте архив и выполните `./install.sh`. В 1.1.55 и следующих версиях кнопка «Скачать и установить» проверяет SHA-256 и обновляет программу и CLI. После установки выйдите из CallMy и запустите его снова. Предыдущие файлы сохраняются с суффиксом `.previous`.
+Для первого перехода на [1.1.57](https://github.com/dictovod/CallMy/releases/download/v1.1.57/CallMy-compact-linux-amd64.tar.gz) закройте CallMy, распакуйте архив и выполните `./install.sh`. В 1.1.55 и следующих версиях кнопка «Скачать и установить» проверяет SHA-256 и обновляет программу и CLI. После установки выйдите из CallMy и запустите его снова. Предыдущие файлы сохраняются с суффиксом `.previous`.
 
 Распакуйте архив и из этой папки выполните:
 
